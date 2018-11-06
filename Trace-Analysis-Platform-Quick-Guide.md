@@ -14,5 +14,6 @@ Put the downloaded JAR file in %ECLIPSE_HOME/dropins/plugins folder.
 1. Launch the Eclipse platform with the plug-in
 2. Right-click on a Java Project on the package explorer
 3. Choose `Instrumentation` command to instrument the Java project<br>
+![instrumentation](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/wiki/Trace-Analysis-Platform-Quick-Guide/images/instrumentation.jpg)
 Don't instrument the already instrumented Java project. Multiple applications of instrumentation to one project may cause an illegal trace collection. To cancel the previous instrumentation, re-build the project.
 4. Run or Debug the instrumented Java project by `Run as`/`Debug as` -> `Java Application with Tracer` command to collect an execution trace
