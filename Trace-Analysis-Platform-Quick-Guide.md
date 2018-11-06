@@ -5,7 +5,7 @@ The Trace Analysis Platform is an Eclipse plug-in that serves as a platform for 
 1. Installing the Eclipse platform<br>
 Since the Trace Analysis Platform is an Eclipse plug-in, first, the Eclipse platform is needed on your machine.
 2. Downloads<br>
-The latest version of the plug-in is here.
+The latest version of the plug-in is <a href="https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/releases">here</a>.
 3. Installing the plug-in<br>
 Put the downloaded plug-in JAR file in %ECLIPSE_HOME/dropins/plugins folder.
 
