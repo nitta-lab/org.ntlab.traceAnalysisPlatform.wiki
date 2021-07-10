@@ -17,8 +17,8 @@ Put the downloaded JAR file into %ECLIPSE_HOME/dropins/plugins folder.
 ![instrumentation](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/wiki/images/instrumentation.jpg)<br>
 <strong>Don't instrument the already instrumented Java project.</strong> Multiple applications of instrumentation to the same project may cause an illegal trace collection. To cancel the previous instrumentation, re-build the project.
 4. Run or Debug the instrumented Java project by `Run as`/`Debug as` -> `Java Application with Tracer` command to collect an execution trace.<br>
-If the Java project has been instrumented by `Instrumentation for Offline Analysis` command, then the collected trace is output on the console just after the program terminates. If it has been instrumented by `Instrumentation for Online Analysis` command, then the collected trace is stored in the memory and some online analysis can be performed when the program is suspended on the Eclipse debugger.
-<br>
+If the Java project has been instrumented by `Instrumentation for Offline Analysis` command, then the collected trace is output on the console just after the program terminates. If it has been instrumented by `Instrumentation for Online Analysis` command, then the collected trace is stored in the memory and some online analysis can be performed when the program is suspended on the Eclipse debugger.<br>
+
 ***
 
 ![tracecollection](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/wiki/images/tracecollection.jpg)
